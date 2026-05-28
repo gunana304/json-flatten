@@ -1,0 +1,1 @@
+{"name":"json-flatten","version":"1.0.0","main":"index.js","bin":{"json-flatten":"./index.js"},"license":"CC0-1.0"}
