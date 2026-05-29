@@ -17,3 +17,4 @@ if (require.main === module) {
   console.log(JSON.stringify(flatten(data), null, 2));
 }
 module.exports = flatten;
+// v2
